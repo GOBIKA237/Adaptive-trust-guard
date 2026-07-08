@@ -1,0 +1,4 @@
+Method,Accuracy,Precision,Recall,F1
+Rule-Based Detection,0.72,0.9,0.45,0.6
+Semantic Detection,0.76,0.88,0.55,0.68
+AdaptiveTrustGuard,0.8,1.0,0.6,0.75
